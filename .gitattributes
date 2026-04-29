@@ -1,0 +1,24 @@
+* text=auto eol=lf
+
+# Binary files — never normalise line endings
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.zip binary
+*.tar.gz binary
+*.tgz binary
+*.xlsx binary
+*.xls binary
+*.docx binary
+*.doc binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
